@@ -6,7 +6,6 @@ The system uses the K-Nearest Neighbors (KNN) algorithm to analyze health parame
 🎯 Objectives
 
 To analyze patient medical data related to heart health
-
 To train a machine learning model for heart disease prediction
 
 To provide an easy-to-use web-based interface for prediction
