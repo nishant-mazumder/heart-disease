@@ -67,20 +67,11 @@ The dataset contains medical attributes related to heart health. Common features
 git clone https://github.com/nishant-mazumder/heart-disease.git
 cd heart-disease
 ```
-2. **Create Virtual Environment**
-```bash
-python -m venv venv 
-```
-3. **Activate Virtual Environment**
-```bash
-- Windows: venv\Scripts\activate
-- Mac/Linux: source venv/bin/activate
-```
-4.**Install Dependencies**
+2.**Install Dependencies**
 ```bash
 pip install -r requirements.txt
 ```
-5. **Run Streamlit App**
+3. **Run Streamlit App**
 ```bash
 streamlit run app.py
 ```
