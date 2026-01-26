@@ -66,3 +66,38 @@ The dataset contains medical attributes related to heart health. Common features
 ```bash
 git clone https://github.com/nishant-mazumder/heart-disease.git
 cd heart-disease
+
+
+## 🌐 Deployment
+The application is deployed for free using **Streamlit Community Cloud**.  
+The trained model is integrated into a Streamlit web application and hosted online, allowing users to access it through a web browser without any installation.  
+
+**🔗 Live Demo:**  
+
+---
+
+## 📊 Results
+- The model successfully predicts heart disease risk based on medical parameters  
+- Provides real-time results through a user-friendly interface  
+- Demonstrates good accuracy and fast response time  
+
+---
+
+## ✅ Advantages
+- Early detection of heart disease risk  
+- Easy-to-use interface  
+- Fast and automated prediction  
+- Can assist healthcare professionals  
+
+---
+
+## ⚠️ Limitations
+- Depends on dataset quality  
+- Cannot replace professional medical diagnosis  
+- Limited to available input features  
+
+---
+
+## ⚖️ Disclaimer
+This application is intended for **educational purposes only** and should not be used as a substitute for professional medical advice or diagnosis.
+
