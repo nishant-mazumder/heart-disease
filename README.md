@@ -10,6 +10,7 @@ To provide an easy-to-use web-based interface for prediction
 To assist in early risk assessment and decision-making
 
 🧠 Machine Learning Approach
+
 Type: Supervised Learning
 Algorithm Used: K-Nearest Neighbors (KNN)
 Target Variable:
