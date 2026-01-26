@@ -66,7 +66,6 @@ The dataset contains medical attributes related to heart health. Common features
 ```bash
 git clone https://github.com/nishant-mazumder/heart-disease.git
 cd heart-disease
-Activate Virtual Environment 
 ```
 2. **Create Virtual Environment**
 ```bash
