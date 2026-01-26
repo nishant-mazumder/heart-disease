@@ -80,7 +80,7 @@ streamlit run app.py
 The application is deployed for free using **Streamlit Community Cloud**.  
 The trained model is integrated into a Streamlit web application and hosted online, allowing users to access it through a web browser without any installation.  
 
-**🔗 Live Demo:**  
+**🔗 Live Demo:** : https://nishant-mazumder-heart-disease-app-kozukf.streamlit.app/ 
 
 ---
 
