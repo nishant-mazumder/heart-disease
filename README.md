@@ -2,12 +2,17 @@ Heart disease is one of the leading causes of death worldwide, and early detecti
 
 The system uses the K-Nearest Neighbors (KNN) algorithm to analyze health parameters and classify whether a person is at High Risk or Low Risk of heart disease. An interactive web interface is built using Streamlit, allowing users to easily input medical details and receive instant predictions.
 
+
 🎯 Objectives
 
 To analyze patient medical data related to heart health
+
 To train a machine learning model for heart disease prediction
+
 To provide an easy-to-use web-based interface for prediction
+
 To assist in early risk assessment and decision-making
+
 
 🧠 Machine Learning Approach
 
